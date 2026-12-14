@@ -1,4 +1,4 @@
-function add_ufo(x,y,speed,collision)
+function AddUfo(x,y,speed,collision)
   if collision == false then
     pewpew.new_ufo(x,y,speed)
   end
@@ -7,4 +7,4 @@ function add_ufo(x,y,speed,collision)
     pewpew.ufo_set_enable_collisions_with_walls(ufo,true)
   end
 end
--- Example: add_ufo(500fx,500fx,3fx,true)
+-- Example: AddUfo(500fx,500fx,3fx,true)
