@@ -47,6 +47,7 @@ The following **22 levels** (and 1 code folder) are **fully allowed for everyone
 * `test 321's Sandbox`
 * `Waves x Eskiv`
 * Folder: `Examples code`
+* Folder: `logics`
 
 ---
 
@@ -91,4 +92,4 @@ You must also credit me inside your level's `manifest.json` file.
 
 ---
 
-Version of this file: `0.7.100`
+Version of this file: `0.7.101`
