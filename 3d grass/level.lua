@@ -6,6 +6,9 @@ require("/dynamic/enemies/bosore/bosore.lua")
 require("/dynamic/logics/ufo.lua")
 require("/dynamic/logics/shield_spawn_with_particles.lua")
 require("/dynamic/logics/particles_at_level.lua")
+require("/dynamic/logics/joystick_colors.lua")
+require("/dynamic/logics/random_enemy.lua")
+require("/dynamic/logics/pointonium_disable.lua")
 
 local ground = pewpew.new_customizable_entity(0fx,0fx)
 pewpew.customizable_entity_set_mesh(ground,"/dynamic/assets/background.lua",0)
@@ -22,11 +25,12 @@ local function random_position()
   return fmath.random_fixedpoint(0fx,width),fmath.random_fixedpoint(0fx,height)
 end
 
-pewpew.configure_player(0,{shield = 2,camera_distance = -85fx,camera_rotation_x_axis = fmath.tau()/-28fx})
+pewpew.configure_player(0,{shield = 2,camera_distance = -125fx,camera_rotation_x_axis = fmath.tau()/-32fx})
 local ship = pewpew.new_player_ship(width/8fx,height/8fx,0)
 pewpew.set_player_ship_speed(ship,1fx,1fx/4fx-1fx,-1)
 pewpew.configure_player_ship_weapon(ship,{frequency = pewpew.CannonFrequency.FREQ_15,cannon = pewpew.CannonType.TIC_TOC})
-pewpew.configure_player(0,{move_joystick_color = 0x23ff23b0,shoot_joystick_color = 0x23ff23b0})
+MoveJoystickColor(0x23ff23b0)
+ShootJoystickColor(0x23ff23b0)
 
 pewpew.customizable_entity_start_spawning(ground,93)
 pewpew.customizable_entity_start_spawning(ground2,97)
@@ -49,7 +53,8 @@ pewpew.add_update_callback(function()
     pewpew.stop_game()
   end
   if pewpew.entity_get_is_alive(ship) then
-    level_particles(0fx,1000fx,0fx,1000fx,50fx,fmath.random_fixedpoint(-2fx,2fx),fmath.random_fixedpoint(-2fx,2fx),fmath.random_fixedpoint(-2fx,2fx),0x00ff00ff,0x00ff00cc,57,1)
+    PointoniumDisable()
+    LevelParticles(0fx,1000fx,0fx,1000fx,50fx,fmath.random_fixedpoint(-2fx,2fx),fmath.random_fixedpoint(-2fx,2fx),fmath.random_fixedpoint(-2fx,2fx),0x00ff00ff,0x00ff00cc,57,1)
     if time%17 == 0 then
       local x,y = random_position()
       pewpew.new_baf_blue(x,y,fmath.random_fixedpoint(0fx,fmath.tau()),8fx,1192)
@@ -61,6 +66,9 @@ pewpew.add_update_callback(function()
     if time%47 == 0 then
       local x,y = random_position()
       pewpew.new_baf_red(x,y,fmath.random_fixedpoint(0fx,fmath.tau()),7fx,1192)
+    end
+    if time%100 == 0 then
+      RandomEnemy(1000,1000)
     end
     if time%276 == 0 then
       local x,y = random_position()
@@ -91,7 +99,7 @@ pewpew.add_update_callback(function()
     end
     if time%1650 == 0 then
       local x,y = random_position()
-      shield_spawn(x,y,25,0xffff00ee,1,420)
+      ShieldSpawn(x,y,25,0xffff00ee,1,420)
     end
     if time%700 == 0 then
       local x,y = random_position()
@@ -107,7 +115,7 @@ pewpew.add_update_callback(function()
     end
     if time%2650 == 0 then
       local x,y = random_position()
-      add_ufo(x,y,3fx,true)
+      AddUfo(x,y,3fx,true)
     end
     if time%2000 == 0 then
       local x,y = random_position()
@@ -119,7 +127,6 @@ pewpew.add_update_callback(function()
     if time == 1500 then
       local x,y = random_position()
       pewpew.new_super_mothership(x,y,pewpew.MothershipType.FIVE_CORNERS,fmath.random_fixedpoint(0fx,fmath.tau()))
-      pewpew.new_floating_message(x,y,"BOSS",{scale = 1fx,ticks_before_fade = 60,is_optional = false})
     end
     if time == 3500 then
       local px,py = pewpew.entity_get_position(ship)
@@ -129,7 +136,6 @@ pewpew.add_update_callback(function()
     if time == 4500 then
       local x,y = random_position()
       pewpew.new_smothership(x,y,pewpew.MothershipType.SIX_CORNERS,fmath.random_fixedpoint(0fx,fmath.tau()))
-      pewpew.new_floating_message(x,y,"BOSS",{scale = 1fx,ticks_before_fade = 60,is_optional = false})
       for count = 1,15 do
         pewpew.new_spiny(x,y,fmath.random_fixedpoint(0fx,fmath.tau()),3fx)
       end
@@ -180,7 +186,7 @@ pewpew.add_update_callback(function()
       end
       if time%300 == 0 then
         local x,y = random_position()
-        add_ufo(x,y,4fx,true)
+        AddUfo(x,y,4fx,true)
       end
     end
 
