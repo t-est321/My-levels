@@ -8,7 +8,7 @@ This project, including all Lua scripts and level data, is the exclusive propert
 
 ## 🚫 Warning
 
-**Allowed only:** `kernelitt` • `Hypergenus12`
+**Allowed only:** `kernelitt` • `Hypergenus12` • `RATTLERPLAYE` • `tbarkXD`
 
 **Not allowed:** 
 * **Blacklisted users:** `AZT786 -/>` • `JF` • `artiekra` • `SKPG-Tech` • `FLAVOUR` • `kajzeir` • `Erma` • `Fracix` • `MnHs` • `WinterNox` • `Tasty Kiwi` • `rally4` • `COLORFUL` • `Flasherø` • `*Søūk*` • `tavitu` • `*UNITY*` • `glebi574` • `Krispyø` • `_=:Jarate:=_` • `ZERO` • `Momos Necto` • `_BasedXSasha` • `arjunbroepic` • `yFIRE` • `FracixPL` • `Nix :D` • `neoncube` • `Foch` • `Arhip` • `Kira` • `myself` • `ZAPODA` • `Ghøul` • `kamalik` • `artemwow`
@@ -110,4 +110,4 @@ You must also credit me inside your level's `manifest.json` file.
 
 ---
 
-Version of this file: `0.7.115`
+Version of this file: `0.7.116`
