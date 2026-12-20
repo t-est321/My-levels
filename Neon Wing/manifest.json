@@ -1,0 +1,14 @@
+{
+  "name": "Neon Wing",
+  "entry_point": "level.lua",
+  "has_score_leaderboard": true,
+  "information": "Move to dodge. Aim to fire twin lasers",
+  "descriptions": [
+    "A wireframe 3D rail shooter with twin lasers, weaving fighters, rotating barriers, repair rings, and escalating waves."
+  ],
+  "rank_thresholds_1p": {
+    "bronze": 2000,
+    "silver": 8000,
+    "gold": 20000
+  }
+}
