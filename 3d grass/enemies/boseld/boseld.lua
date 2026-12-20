@@ -2,11 +2,11 @@
 local boselds = {}
 function boseld_update(entity_id)
   local data = boselds[entity_id]
+  if data == nil then return true end
   local x,y = pewpew.entity_get_position(entity_id)
   pewpew.customizable_entity_set_mesh_angle(entity_id,data[3],0fx,0fx,1fx)
-  data[3] = data[3]+0.1000fx
+  data[3] = (data[3]+fmath.from_fraction(1,4))%fmath.tau()
 
-  if data == nil then return true end
   if data[4] > 0 then
     data[4] = data[4] - 1
     if data[4] == 0 then
@@ -34,6 +34,7 @@ function boseld_update(entity_id)
   end
 end
 function boseld_collide_with_ship(entity_id,pindex,ship_entity_id)
+  if pewpew.entity_get_is_started_to_be_destroyed(entity_id) then return end
   pewpew.customizable_entity_start_exploding(entity_id,50)
   local x,y = pewpew.entity_get_position(entity_id)
   pewpew.play_sound("/dynamic/enemies/boseld/sound.lua",1,x,y)
@@ -41,12 +42,15 @@ function boseld_collide_with_ship(entity_id,pindex,ship_entity_id)
   pewpew.add_damage_to_player_ship(ship_entity_id,1)
 end
 function boseld_weapon_collision(entity_id,weapon_description)
+  if pewpew.entity_get_is_started_to_be_destroyed(entity_id) then return true end
   local data = boselds[entity_id]
+  if data == nil then return true end
 
   if data == nil then return true end
   pewpew.customizable_entity_set_mesh(entity_id,"/dynamic/enemies/boseld/boseld_graphic_white.lua",0)
   data[4] = 2
 
+  data[2] = data[2]-1
   if data[2] >= 0 then
     local ra = fmath.random_fixedpoint(0fx,fmath.tau())
     pewpew.increase_score_of_player(0,15)
@@ -56,13 +60,11 @@ function boseld_weapon_collision(entity_id,weapon_description)
     pewpew.new_mothership_bullet(x,y,3fx+ra,3fx,0x30ff40ff,false)
     pewpew.new_mothership_bullet(x,y,5fx+ra,3fx,0x3040ffff,false)
   end
-  if data[2] == 0 then
+  if data[2] <= 0 then
     pewpew.customizable_entity_start_exploding(entity_id,35)
     local x,y = pewpew.entity_get_position(entity_id)
     pewpew.play_sound("/dynamic/enemies/boseld/sound.lua",1,x,y)
     pewpew.new_floating_message(x,y,"#24ff2fff350",{scale = 1fx+1fx/4fx,ticks_before_fade = 10,is_optional = true})
-  else
-    data[2] = data[2]-1
   end
   return true
 end
