@@ -1,4 +1,12 @@
+local pointonium_disable_enabled = true
+
+function DisablePointoniumDisable()
+  pointonium_disable_enabled = false
+end
+
 function PointoniumDisable()
+  if not pointonium_disable_enabled then return end
+
   if pewpew.get_entity_count(pewpew.EntityType.POINTONIUM) > 0 then
     local entities_list = pewpew.get_all_entities()
     for _,entity_id in ipairs(entities_list) do
@@ -11,4 +19,5 @@ function PointoniumDisable()
     pewpew.increase_score_streak_of_player(0,-999)
   end
 end
--- Example: PointoniumDisable()
+
+-- Call DisablePointoniumDisable() to keep pointonium and score streaks.
