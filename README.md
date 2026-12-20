@@ -18,6 +18,11 @@ This project, including all Lua scripts and level data, is the exclusive propert
 * **Zero AI Policy:** Any level generated or assisted by Artificial Intelligence (AI) will result in an immediate blacklist.
 * **Strict File Limit:** Using full levels outside the **Allowed Levels** section (exceeding the 1–2 file limit) will result in an immediate blacklist.
 
+### 🛑 Maze Generator — Strict Copyright Prohibition
+It is **strictly forbidden** to copy, extract, modify, or use **any fragments, code snippets, algorithms, or mechanics** from the level **Maze Generator** in any project. 
+* **No Exceptions:** This prohibition applies to **everyone without exception**, including users listed in the **Allowed only** section.
+* **Zero Tolerance Penalty:** Anyone caught using any part of **Maze Generator** will receive an **immediate permanent blacklist** and an instant DMCA / copyright infringement claim to have their level removed from PewPew Live.
+
 ### 🔍 Personal & Automated Verification & Enforcement
 Every level uploaded to **PewPew Live** is personally checked by me via my account (`test 321`) alongside automated verification. If **even a single rule violation** is found during my inspection, the player is **automatically blacklisted immediately**, and their record is added to the temporary or permanent ban list shortly after.
 
@@ -113,4 +118,4 @@ You must also credit me inside your level's `manifest.json` file.
 
 ---
 
-Version of this file: `0.7.119`
+Version of this file: `0.7.120`
