@@ -68,7 +68,7 @@ pewpew.add_update_callback(function()
       pewpew.new_baf_red(x,y,fmath.random_fixedpoint(0fx,fmath.tau()),7fx,1192)
     end
     if time%100 == 0 then
-      RandomEnemy(1000,1000)
+      RandomEnemy(width,height)
     end
     if time%276 == 0 then
       local x,y = random_position()
@@ -135,7 +135,7 @@ pewpew.add_update_callback(function()
     end
     if time == 4500 then
       local x,y = random_position()
-      pewpew.new_smothership(x,y,pewpew.MothershipType.SIX_CORNERS,fmath.random_fixedpoint(0fx,fmath.tau()))
+      pewpew.new_super_mothership(x,y,pewpew.MothershipType.SIX_CORNERS,fmath.random_fixedpoint(0fx,fmath.tau()))
       for count = 1,15 do
         pewpew.new_spiny(x,y,fmath.random_fixedpoint(0fx,fmath.tau()),3fx)
       end
