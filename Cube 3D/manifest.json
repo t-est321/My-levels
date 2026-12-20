@@ -1,0 +1,7 @@
+{
+  "name": "Cube 3D",
+  "descriptions": ["Roll with the move stick."],
+  "information": "Collect prisms to unlock exits. Gold coins build a 90-tick combo. Mini pads unlock narrow ledges and double climbs. Blue/orange switches toggle bridges. Ride platforms and use paired warps.",
+  "entry_point": "level.lua",
+  "has_score_leaderboard": false
+}
