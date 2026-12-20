@@ -1,7 +1,5 @@
 # PewPew Live: My Custom Lua Levels
 
-> An archive of my old levels is coming soon!
-
 Note: *The level **Maze Generator** is protected by copyright and therefore is not available in this GitHub repository.*
 
 This project, including all Lua scripts and level data, is the exclusive property of `t-est321`. 
@@ -10,20 +8,37 @@ This project, including all Lua scripts and level data, is the exclusive propert
 
 ## 🚫 Warning
 
-**Allowed only:** `kernelitt` • `Green Stick` • `Hypergenus12` • `artemwow`
+**Allowed only:** `kernelitt` • `Hypergenus12`
 
 **Not allowed:** 
-* **First-time level creators** (any user creating their very first level is automatically blacklisted)
-* **Level copiers** (any user who creates an approximate copy of another creator's level is automatically blacklisted)
-* **Specific users:** `AZT786 -/>` • `JF` • `artiekra` • `SKPG-Tech` • `FLAVOUR` • `kajzeir` • `Erma` • `RATTLERPLAYE` • `Fracix` • `MnHs` • `WinterNox` • `Tasty Kiwi` • `rally4` • `tbarkXD` • `COLORFUL` • `Flasherø` • `*Søūk*` • `tavitu` • `*UNITY*` • `glebi574` • `Krispyø` • `_=:Jarate:=_` • `ZERO` • `Momos Necto` • `_BasedXSasha` • `arjunbroepic` • `yFIRE` • `FracixPL` • `Nix :D` • `neoncube` • `Foch` • `Arhip` • `Kira` • `myself` • `ZAPODA` • `Ghøul`
+* **Blacklisted users:** `AZT786 -/>` • `JF` • `artiekra` • `SKPG-Tech` • `FLAVOUR` • `kajzeir` • `Erma` • `Fracix` • `MnHs` • `WinterNox` • `Tasty Kiwi` • `rally4` • `COLORFUL` • `Flasherø` • `*Søūk*` • `tavitu` • `*UNITY*` • `glebi574` • `Krispyø` • `_=:Jarate:=_` • `ZERO` • `Momos Necto` • `_BasedXSasha` • `arjunbroepic` • `yFIRE` • `FracixPL` • `Nix :D` • `neoncube` • `Foch` • `Arhip` • `Kira` • `myself` • `ZAPODA` • `Ghøul` • `kamalik` • `artemwow`
+* **First-time level creators:** Any user creating their very first level is **automatically blacklisted**.
+* **Level copiers:** Any user who creates an approximate copy of another creator's level is **automatically blacklisted**.
+* **Re-uploading without changes:** Any player who downloads any level(s) and publishes them without modifications will be **automatically blacklisted**.
+* **AI usage:** Any player caught using Artificial Intelligence (AI) to generate, modify, or assist with level creation will be **automatically blacklisted**.
+* **Unauthorized full-level usage:** Any player who uses a ready-made level not listed in the **Allowed Levels** section (beyond the strictly allowed limit of 1–2 files) will be **automatically blacklisted for 1 year**.
+
+### 📋 Blacklist Log
+The following users are blacklisted permanently or temporarily due to rule violations or prolonged inactivity:
+
+| Username | Ban Date | Unban Date | Reason |
+| :--- | :--- | :--- | :--- |
+| `artiekra` | 2026-12-21 | Never | Using AI for level creation |
+| `Erma` | 2026-12-21 | Never | Using AI for level creation |
+| `rally4` | 2026-12-21 | Never | Using AI for level creation |
+| `myself` | 2026-12-21 | Never | Using AI for level creation |
+| `COLORFUL` | 2026-12-21 | 2031-12-21 | Using AI for level creation |
+| `Green Stick` | 2026-12-21 | 2027-12-21 | Prolonged inactivity (offline) |
+| `kamalik` | 2026-12-21 | 2027-12-21 | Publishing levels without changes |
+| `artemwow` | 2026-12-21 | 2027-12-21 | Using AI for level creation |
 
 **Enforcement Notice:** If any blacklisted user is caught using my code, a copyright infringement claim or a community report will be submitted immediately to remove their level from PewPew Live.
 
 ---
 
-## 🔓 Exceptions
+## 🔓 Allowed Levels
 
-The following **22 levels** (and 1 code folder) are **fully allowed for everyone** (including blacklisted users and first-time creators):
+The following **25 levels** (and 2 code folders) are **fully allowed for everyone** (including blacklisted users and first-time creators):
 * `Fury timer`
 * `Eskiv No boxes`
 * `Particle trail`
@@ -46,6 +61,9 @@ The following **22 levels** (and 1 code folder) are **fully allowed for everyone
 * `Eskiv Core Waves`
 * `test 321's Sandbox`
 * `Waves x Eskiv`
+* `3d grass`
+* `Cube 3D`
+* `Neon Wing`
 * Folder: `Examples code`
 * Folder: `logics`
 
@@ -92,4 +110,4 @@ You must also credit me inside your level's `manifest.json` file.
 
 ---
 
-Version of this file: `0.7.101`
+Version of this file: `0.7.115`
