@@ -12,11 +12,16 @@ This project, including all Lua scripts and level data, is the exclusive propert
 
 **Not allowed:** 
 * **Blacklisted users:** `AZT786 -/>` • `JF` • `artiekra` • `SKPG-Tech` • `FLAVOUR` • `kajzeir` • `Erma` • `Fracix` • `MnHs` • `WinterNox` • `Tasty Kiwi` • `rally4` • `COLORFUL` • `Flasherø` • `*Søūk*` • `tavitu` • `*UNITY*` • `glebi574` • `Krispyø` • `_=:Jarate:=_` • `ZERO` • `Momos Necto` • `_BasedXSasha` • `arjunbroepic` • `yFIRE` • `FracixPL` • `Nix :D` • `neoncube` • `Foch` • `Arhip` • `Kira` • `myself` • `ZAPODA` • `Ghøul` • `kamalik` • `artemwow`
-* **First-time level creators:** Any user creating their very first level is **automatically blacklisted**.
-* **Level copiers:** Any user who creates an approximate copy of another creator's level is **automatically blacklisted**.
-* **Re-uploading without changes:** Any player who downloads any level(s) and publishes them without modifications will be **automatically blacklisted**.
-* **AI usage:** Any player caught using Artificial Intelligence (AI) to generate, modify, or assist with level creation will be **automatically blacklisted**.
-* **Unauthorized full-level usage:** Any player who uses a ready-made level not listed in the **Allowed Levels** section (beyond the strictly allowed limit of 1–2 files) will be **automatically blacklisted for 1 year**.
+* **Experienced Creators Only:** Users creating their very first level are automatically restricted from using this code.
+* **Original Projects Only:** Creating approximate copies or clones of existing levels will result in an immediate blacklist.
+* **No Unmodified Re-uploads:** Publishing downloaded levels without substantial changes is strictly prohibited and leads to an immediate blacklist.
+* **Zero AI Policy:** Any level generated or assisted by Artificial Intelligence (AI) will result in an immediate blacklist.
+* **Strict File Limit:** Using full levels outside the **Allowed Levels** section (exceeding the 1–2 file limit) will result in an immediate blacklist.
+
+### 🔍 Personal & Automated Verification & Enforcement
+Every level uploaded to **PewPew Live** is personally checked by me via my account (`test 321`) alongside automated verification. If **even a single rule violation** is found during my inspection, the player is **automatically blacklisted immediately**, and their record is added to the temporary or permanent ban list shortly after.
+
+**Enforcement Notice:** If any blacklisted user is caught using my code, a copyright infringement claim or a community report will be submitted immediately to remove their level from PewPew Live.
 
 ### 📋 Blacklist Log
 The following users are blacklisted permanently or temporarily due to rule violations or prolonged inactivity:
@@ -31,8 +36,6 @@ The following users are blacklisted permanently or temporarily due to rule viola
 | `Green Stick` | 2026-12-21 | 2027-12-21 | Prolonged inactivity (offline) |
 | `kamalik` | 2026-12-21 | 2027-12-21 | Publishing levels without changes |
 | `artemwow` | 2026-12-21 | 2027-12-21 | Using AI for level creation |
-
-**Enforcement Notice:** If any blacklisted user is caught using my code, a copyright infringement claim or a community report will be submitted immediately to remove their level from PewPew Live.
 
 ---
 
@@ -110,4 +113,4 @@ You must also credit me inside your level's `manifest.json` file.
 
 ---
 
-Version of this file: `0.7.116`
+Version of this file: `0.7.119`
