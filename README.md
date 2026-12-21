@@ -16,7 +16,7 @@ This project, including all Lua scripts and level data, is the exclusive propert
 * **Original Projects Only:** Creating approximate copies or clones of existing levels will result in an immediate blacklist.
 * **No Unmodified Re-uploads:** Publishing downloaded levels without substantial changes is strictly prohibited and leads to an immediate blacklist.
 * **Zero AI Policy:** Any level generated or assisted by Artificial Intelligence (AI) will result in an immediate blacklist.
-* **Strict File Limit:** Using full levels outside the **Allowed Levels & Assets** section (exceeding the 1–2 file limit) will result in an immediate blacklist.
+* **Strict File Limit:** Using full levels outside the **Allowed Levels & Assets** section (exceeding the 1–3 file limit) will result in an immediate blacklist.
 
 ### 🛑 Maze Generator — Strict Copyright Prohibition
 It is **strictly forbidden** to copy, extract, modify, or use **any fragments, code snippets, algorithms, or mechanics** from the level **Maze Generator** in any project. 
@@ -29,7 +29,7 @@ Every level uploaded to **PewPew Live** is personally checked by me via my accou
 **Enforcement Notice:** If any blacklisted user is caught using my code, a copyright infringement claim or a community report will be submitted immediately to remove their level from PewPew Live.
 
 ### 📋 Blacklist Log (Total Access Revocation)
-The following users are **completely banned from using any levels, scripts, or files from this repository without exception** (including public levels and custom enemy files) due to rule violations or prolonged inactivity:
+The following users are **completely banned from using any levels, scripts, or files from this repository without exception** (including public levels, archives, and custom enemy files) due to rule violations or prolonged inactivity:
 
 | Username | Ban Date | Unban Date | Reason |
 | :--- | :--- | :--- | :--- |
@@ -39,14 +39,21 @@ The following users are **completely banned from using any levels, scripts, or f
 | `myself` | 2026-12-21 | Never | Using AI for level creation |
 | `COLORFUL` | 2026-12-21 | 2031-12-21 | Using AI for level creation |
 | `Green Stick` | 2026-12-21 | 2027-12-21 | Prolonged inactivity (offline) |
-| `kamalik` | 2026-12-21 | 2027-12-21 | Publishing levels without changes |
+| `kamalik` | 2026-12-21 | 2027-01-04 | Publishing levels without changes |
 | `artemwow` | 2026-12-21 | 2027-12-21 | Using AI for level creation |
+
+---
+
+## 📦 Repository Archives
+
+* **`My levels.zip`:** Complete archive containing all of my old custom levels (excluding *Maze Generator*). Subject to all licensing, attribution, and restriction rules listed below.
+* **`enemies.zip`:** Complete archive containing all of my custom enemy files. Fully allowed for everyone (except users listed in the **Blacklist Log**), provided proper attribution is given.
 
 ---
 
 ## 🔓 Allowed Levels & Assets
 
-* **Custom Enemy Files:** **All users** (except those listed in the **Blacklist Log** above) are fully allowed to use **custom enemy files** across any levels, provided the attribution rules below are followed.
+* **Custom Enemy Files (`enemies.zip`):** **All users** (except those listed in the **Blacklist Log** above) are fully allowed to use **custom enemy files** across any levels, provided the attribution rules below are followed.
 * **Public Levels & Folders:** The following **25 levels** (and 2 code folders) are **fully allowed for everyone** (including first-time creators, but excluding **Blacklist Log** users):
   * `Fury timer`
   * `Eskiv No boxes`
@@ -80,7 +87,7 @@ The following users are **completely banned from using any levels, scripts, or f
 
 ## 📜 Licensing & Attribution Rules
 
-You are free to use permitted code from this repository for educational purposes or as a reference for your own projects. **However, you are strictly limited to using a maximum of 1–2 entire files per project** (excluding custom enemy files and levels listed in **Allowed Levels & Assets**). In addition, if you use any code from this repository in your level, you must fulfill the following two requirements:
+You are free to use permitted code from this repository for educational purposes or as a reference for your own projects. **However, you are strictly limited to using a maximum of 1–3 entire files per project** (excluding custom enemy files from `enemies.zip` and levels listed in **Allowed Levels & Assets**). In addition, if you use any code from this repository in your level, you must fulfill the following two requirements:
 
 ### 1. Lua File Comment
 You must add a comment at the top of your `.lua` script file:
@@ -88,7 +95,7 @@ You must add a comment at the top of your `.lua` script file:
   ```lua
   -- code by test 321
   ```
-* If you used an entire file as a base **(maximum 1–2 files allowed)**:
+* If you used an entire file as a base **(maximum 1–3 files allowed)**:
   ```lua
   -- file by test 321
   ```
@@ -119,4 +126,4 @@ You must also credit me inside your level's `manifest.json` file.
 
 ---
 
-Version of this file: `0.7.350`
+Version of this file: `0.7.377`
